@@ -1,0 +1,2 @@
+# lecture
+Lecture on GenAI
